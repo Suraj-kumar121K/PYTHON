@@ -109,12 +109,13 @@ for i in range(len(b)):
 print(rest)"""
 
 def pattern(num):
+    mid = (num + 1) // 2
     for i in range(1, num + 1):
         for j in range(1, num + 1):
-            if i % 2 == 0:
-                print("0", end=" ")
+            if i == mid or j == mid:
+                print("*", end=" ")
             else:
-                print("1", end=" ")
+                print(" ", end=" ")
         print()
 num = int(input("Enter a Number: "))
 pattern(num)
