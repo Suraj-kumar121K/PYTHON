@@ -98,7 +98,7 @@ for i in a:
 print(rest)"""
 
 # 15. Merge two lists using loop.
-a = [1, 2, 3, 4]
+"""a = [1, 2, 3, 4]
 b = [5, 6, 7, 8]
 rest = []
 for i in range(len(a)):
@@ -106,4 +106,15 @@ for i in range(len(a)):
 
 for i in range(len(b)):
     rest.append(b[i])
-print(rest)
+print(rest)"""
+
+def pattern(num):
+    for i in range(1, num + 1):
+        for j in range(1, num + 1):
+            if i % 2 == 0:
+                print("0", end=" ")
+            else:
+                print("1", end=" ")
+        print()
+num = int(input("Enter a Number: "))
+pattern(num)
