@@ -108,14 +108,10 @@ for i in range(len(b)):
     rest.append(b[i])
 print(rest)"""
 
-def pattern(num):
-    mid = (num + 1) // 2
-    for i in range(1, num + 1):
-        for j in range(1, num + 1):
-            if i == mid or j == mid:
-                print("*", end=" ")
-            else:
-                print(" ", end=" ")
+def Right_pattern(nums):
+    for i in range(1, nums + 1):
+        for j in range(1, i + 1):
+            print("*", end=" ")
         print()
-num = int(input("Enter a Number: "))
-pattern(num)
+nums = int(input("Enter a number: "))
+Right_pattern(nums)
