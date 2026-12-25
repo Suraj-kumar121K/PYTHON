@@ -1,0 +1,60 @@
+def Square_Pattrn(num):
+    for i in range(1, num + 1):
+        for j in range(1, num + 1):
+            print("*", end=" ")
+        print()
+
+
+def Triangle_Pattern(num):
+    for i in range(1, num + 1):
+        for j in range(i):
+            print("*", end=" ")
+        print()
+        
+def Pyramid_Pattern(num):
+    for i in range(1, num + 1):
+        for j in range(num - i):
+            print(" ", end=" ")
+        for k in range(2 * i - 1):
+            print("*", end=" ")
+        print()
+        
+        
+def cross(num):
+    for i in range(1, num + 1):
+        for j in range(1, num + 1):
+            if i == j or i + j == num + 1:
+                print("*", end=" ")
+            else:
+                print(" ", end=" ")
+        print()
+        
+def Plus(num):
+    mid = num // 2 + 1
+    for i in range(1, num + 1):
+        for j in range(1, num + 1):
+            if i == mid or j == mid:
+                print("*", end=" ")
+            else:
+                print(" ", end=" ")
+        print()
+        
+def sss(num):
+    mid = num // 2 + 1
+    for i in range(1, num + 1):
+        for j in range(1, num + 1):
+            if (i == 1 or j == 1 or i == num or j == num
+                or i == mid or j == mid
+                or i == j or i + j == num + 1):
+                print("*", end=" ")
+            else:
+                print(" ", end=" ")
+        print()
+        
+        
+
+num = int(input("Enter a number: "))
+sss(num)
+
+
+
